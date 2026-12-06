@@ -17,7 +17,7 @@
          "Walk"
       ],
       "reward": "An awesome 10k badge!",
-      "participants": "26580"
+      "participants": "26659"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10066",
@@ -57,7 +57,7 @@
          "Yoga"
       ],
       "reward": "Join now and complete the challenge to earn your Apple Watch trophy badge.",
-      "participants": "146122"
+      "participants": "146550"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10067",
@@ -98,7 +98,7 @@
          "Yoga"
       ],
       "reward": "Join now and complete the challenge to earn your Apple Watch trophy badge.",
-      "participants": "33313"
+      "participants": "33405"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10083",
@@ -138,7 +138,7 @@
          "Yoga"
       ],
       "reward": "Join now and complete the challenge to earn your Apple Watch trophy badge.",
-      "participants": "94481"
+      "participants": "94909"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10084",
@@ -178,7 +178,7 @@
          "Yoga"
       ],
       "reward": "Join now and complete the challenge to earn your Apple Watch trophy badge.",
-      "participants": "38805"
+      "participants": "38892"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10128",
@@ -196,7 +196,7 @@
       ],
       "reward": "Complete the Gatorade NYC: Hydrate the City segment to earn the Bolt, and celebrate the finish.",
       "club": "https://www.strava.com/clubs/547882",
-      "participants": "16386"
+      "participants": "18121"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10129",
@@ -214,7 +214,7 @@
       ],
       "reward": "Complete the Gatorade Philly: Hydrate the City segment to earn the Bolt, and celebrate the finish.",
       "club": "https://www.strava.com/clubs/547882",
-      "participants": "25792"
+      "participants": "26038"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10137",
@@ -287,7 +287,7 @@
       ],
       "reward": "Challenge finishers are eligible for a chance to win Oura Ring 5. T\\u0026Cs apply.",
       "club": "https://www.strava.com/clubs/1210751",
-      "participants": "285215"
+      "participants": "286775"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10142",
@@ -308,7 +308,7 @@
       ],
       "reward": "Run 5K and earn a digital finisher badge.",
       "club": "https://www.strava.com/clubs/108605",
-      "participants": "4341"
+      "participants": "4648"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10143",
@@ -329,7 +329,7 @@
       ],
       "reward": "Run 5K and earn a digital finisher badge.",
       "club": "https://www.strava.com/clubs/108605",
-      "participants": "4850"
+      "participants": "4981"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10158",
@@ -360,6 +360,6 @@
          "Walk"
       ],
       "reward": "Complete the challenge for a new badge and a chance to win a Baffin winter prize pack.",
-      "participants": "31587"
+      "participants": "31745"
    }
 ]
