@@ -1,53 +1,11 @@
 [
    {
-      "challenge_url": "https://www.strava.com/challenges/10142",
-      "cover_url": "https://dgalywyr863hv.cloudfront.net/challenges/10142/10142-cover.png",
-      "logo_url": "https://dgalywyr863hv.cloudfront.net/challenges/10142/10142-logo.png",
-      "name": "Virtual NYRR Resolution Run 5K",
-      "description": "The NYRR Resolution Run 5K is your chance to start 2027 feeling strong, healthy, and accomplished.",
-      "time": "Jan 1, 2027 to Jan 10, 2027  —  1 day until start",
-      "start_date": "Jan 1, 2027",
-      "status": "upcoming",
-      "challenge_days": "10",
-      "task": "Complete the Virtual NYRR Resolution Run 5K",
-      "tags": [
-         "Run",
-         "Trail Run",
-         "Handcycle",
-         "Wheelchair"
-      ],
-      "reward": "Run 5K and earn a digital finisher badge.",
-      "club": "https://www.strava.com/clubs/108605",
-      "participants": "13755"
-   },
-   {
-      "challenge_url": "https://www.strava.com/challenges/10143",
-      "cover_url": "https://dgalywyr863hv.cloudfront.net/challenges/10143/10143-cover.png",
-      "logo_url": "https://dgalywyr863hv.cloudfront.net/challenges/10143/10143-logo.png",
-      "name": "Virtual United Airlines NYC Half",
-      "description": "Take on the One to Run with the Virtual United Airlines NYC Half",
-      "time": "Mar 13, 2027 to Mar 21, 2027  —  72 days until start",
-      "start_date": "Mar 13, 2027",
-      "status": "upcoming",
-      "challenge_days": "9",
-      "task": "Complete the Virtual NYRR United Airlines NYC Half",
-      "tags": [
-         "Run",
-         "Trail Run",
-         "Handcycle",
-         "Wheelchair"
-      ],
-      "reward": "Run 5K and earn a digital finisher badge.",
-      "club": "https://www.strava.com/clubs/108605",
-      "participants": "6721"
-   },
-   {
       "challenge_url": "https://www.strava.com/challenges/10227",
       "cover_url": "https://dgalywyr863hv.cloudfront.net/challenges/10227/10227-cover.png",
       "logo_url": "https://dgalywyr863hv.cloudfront.net/challenges/10227/10227-logo.png",
       "name": "ORTOVOX - Get ready for SNOW",
       "description": "3 weeks. 300 minutes. Get fit and enjoy 20% off in our shop",
-      "time": "Dec 15, 2026 to Jan 4, 2027  —  4 days left",
+      "time": "Dec 15, 2026 to Jan 4, 2027  —  3 days left",
       "start_date": "Dec 15, 2026",
       "status": "running",
       "challenge_days": "21",
@@ -80,7 +38,7 @@
       ],
       "reward": "Get 20% off our entire collection in our shop and a chance to win an avalanche airbag backpack!",
       "club": "https://www.strava.com/clubs/1000513",
-      "participants": "160265"
+      "participants": "160771"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10234",
@@ -88,7 +46,7 @@
       "logo_url": "https://dgalywyr863hv.cloudfront.net/challenges/10234/10234-logo.png",
       "name": "Altra x Fleet Feet: 12 Days of Movement",
       "description": "Make time for movement &amp;amp; earn a discount, plus the chance to win big.",
-      "time": "Dec 21, 2026 to Jan 18, 2027  —  18 days left",
+      "time": "Dec 21, 2026 to Jan 18, 2027  —  17 days left",
       "start_date": "Dec 21, 2026",
       "status": "running",
       "challenge_days": "29",
@@ -101,7 +59,7 @@
       ],
       "reward": "Challenge Finishers get 15% off Altra at Fleet Feet, a digital badge, and the chance to win an epic prize bundle.",
       "club": "https://www.strava.com/clubs/96511",
-      "participants": "74038"
+      "participants": "75037"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10235",
@@ -109,7 +67,7 @@
       "logo_url": "https://dgalywyr863hv.cloudfront.net/challenges/10235/10235-logo.png",
       "name": "POWER PARA SUA CONQUISTA | LAGOA - RJ",
       "description": "Run the segment at Lagoa Rodrigo de Freitas and earn a free Powerade!",
-      "time": "Dec 10, 2026 to Jan 6, 2027  —  6 days left",
+      "time": "Dec 10, 2026 to Jan 6, 2027  —  5 days left",
       "start_date": "Dec 10, 2026",
       "status": "running",
       "challenge_days": "28",
@@ -119,7 +77,7 @@
       ],
       "reward": "Complete the segment, earn a digital badge, and claim one free Powerade at any of the three partner locations!",
       "club": "https://www.strava.com/clubs/2415537",
-      "participants": "8364"
+      "participants": "8373"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10237",
@@ -127,7 +85,7 @@
       "logo_url": "https://dgalywyr863hv.cloudfront.net/challenges/10237/10237-logo.png",
       "name": "Audible Winter Challenge",
       "description": "Brave the cold, and move 6+ hours, to earn the Audible Winter Digital Badge",
-      "time": "Dec 11, 2026 to Jan 11, 2027  —  11 days left",
+      "time": "Dec 11, 2026 to Jan 11, 2027  —  10 days left",
       "start_date": "Dec 11, 2026",
       "status": "running",
       "challenge_days": "32",
@@ -148,7 +106,7 @@
          "Workout"
       ],
       "reward": "Complete the challenge and earn the Audible Winter Digital Badge.",
-      "participants": "65194"
+      "participants": "65511"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10240",
@@ -156,9 +114,9 @@
       "logo_url": "https://dgalywyr863hv.cloudfront.net/challenges/10240/10240-logo.png",
       "name": "VEGEMITE MORE MITEY EVERY DAY",
       "description": "Log 6 activities in 6 weeks for your chance to win Mitey prizes!",
-      "time": "Jan 1, 2027 to Feb 14, 2027  —  1 day until start",
+      "time": "Jan 1, 2027 to Feb 14, 2027  —  44 days left",
       "start_date": "Jan 1, 2027",
-      "status": "upcoming",
+      "status": "running",
       "challenge_days": "45",
       "task": "Log 6 activities in 6 weeks",
       "tags": [
@@ -183,7 +141,7 @@
       ],
       "reward": "Complete the challenge for a chance to meet Gout Gout and watch him race as Vegemite's guest, plus merch!",
       "club": "https://www.strava.com/clubs/2448929",
-      "participants": "20641"
+      "participants": "21773"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10242",
@@ -191,9 +149,9 @@
       "logo_url": "https://dgalywyr863hv.cloudfront.net/challenges/10242/10242-logo.png",
       "name": "Fitness First: BE MORE – 12 active days",
       "description": "Be more than a resolution. 12 active days to earn your digital badge.",
-      "time": "Jan 1, 2027 to Jan 31, 2027  —  1 day until start",
+      "time": "Jan 1, 2027 to Jan 31, 2027  —  30 days left",
       "start_date": "Jan 1, 2027",
-      "status": "upcoming",
+      "status": "running",
       "challenge_days": "31",
       "task": "Get active on at least 12 days",
       "tags": [
@@ -255,7 +213,7 @@
          "Yoga"
       ],
       "reward": "Earn your digital badge and check out the New Year offer: train free for 12 weeks.",
-      "participants": "24421"
+      "participants": "24681"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10243",
@@ -263,9 +221,9 @@
       "logo_url": "https://dgalywyr863hv.cloudfront.net/challenges/10243/10243-logo.png",
       "name": "Pas Normal Studios January Resolution",
       "description": "Commit to the season ahead. Ride 1000 km in January for a chance to win.",
-      "time": "Jan 1, 2027 to Jan 31, 2027  —  1 day until start",
+      "time": "Jan 1, 2027 to Jan 31, 2027  —  30 days left",
       "start_date": "Jan 1, 2027",
-      "status": "upcoming",
+      "status": "running",
       "challenge_days": "31",
       "task": "Ride 1000 km during the month of January",
       "tags": [
@@ -276,7 +234,7 @@
       ],
       "reward": "Complete the challenge by riding 1000 km during January for a chance to win Pas Normal Studios kit and more.",
       "club": "https://www.strava.com/clubs/205018",
-      "participants": "76088"
+      "participants": "76899"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10244",
@@ -284,9 +242,9 @@
       "logo_url": "https://dgalywyr863hv.cloudfront.net/challenges/10244/10244-logo.png",
       "name": "ASICS Comfort Challenge",
       "description": "More comfort to move body and mind. Win a marathon bib for ASICS Marathon de Paris 2027.",
-      "time": "Jan 1, 2027 to Jan 31, 2027  —  1 day until start",
+      "time": "Jan 1, 2027 to Jan 31, 2027  —  30 days left",
       "start_date": "Jan 1, 2027",
-      "status": "upcoming",
+      "status": "running",
       "challenge_days": "31",
       "task": "Run 29km during January",
       "tags": [
@@ -300,7 +258,7 @@
       ],
       "reward": "Run 29km in January for a chance to win 1 of 2 bibs for the ASICS Marathon de Paris 2027 or a Comfort Kit.",
       "club": "https://www.strava.com/clubs/2231411",
-      "participants": "154336"
+      "participants": "156300"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10245",
@@ -308,9 +266,9 @@
       "logo_url": "https://dgalywyr863hv.cloudfront.net/challenges/10245/10245-logo.png",
       "name": "January Flexibility Challenge",
       "description": "Inhale. Exhale. Make time to stretch this month.",
-      "time": "Jan 1, 2027 to Jan 31, 2027  —  1 day until start",
+      "time": "Jan 1, 2027 to Jan 31, 2027  —  30 days left",
       "start_date": "Jan 1, 2027",
-      "status": "upcoming",
+      "status": "running",
       "challenge_days": "31",
       "task": "Complete 5 hours of yoga or workout activities this month",
       "tags": [
@@ -338,7 +296,7 @@
       ],
       "reward": "Earn a digital finisher's badge for your trophy case.",
       "club": "https://www.strava.com/clubs/231407",
-      "participants": "129532"
+      "participants": "132834"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10246",
@@ -346,9 +304,9 @@
       "logo_url": "https://dgalywyr863hv.cloudfront.net/challenges/10246/10246-logo.png",
       "name": "January 10 Hour Swim Challenge",
       "description": "Pool or open water. 10 hours of swimming this month.",
-      "time": "Jan 1, 2027 to Jan 31, 2027  —  1 day until start",
+      "time": "Jan 1, 2027 to Jan 31, 2027  —  30 days left",
       "start_date": "Jan 1, 2027",
-      "status": "upcoming",
+      "status": "running",
       "challenge_days": "31",
       "task": "Complete 10 hours of swimming in a month.",
       "tags": [
@@ -356,7 +314,7 @@
       ],
       "reward": "Earn a digital finisher's badge for your trophy case.",
       "club": "https://www.strava.com/clubs/231407",
-      "participants": "70092"
+      "participants": "71585"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10247",
@@ -364,9 +322,9 @@
       "logo_url": "https://dgalywyr863hv.cloudfront.net/challenges/10247/10247-logo.png",
       "name": "January Walk 30 km Challenge",
       "description": "One foot, then the other. Walk 30 km this month.",
-      "time": "Jan 1, 2027 to Jan 31, 2027  —  1 day until start",
+      "time": "Jan 1, 2027 to Jan 31, 2027  —  30 days left",
       "start_date": "Jan 1, 2027",
-      "status": "upcoming",
+      "status": "running",
       "challenge_days": "31",
       "task": "Walk a total of 30 km (18.6 mi) in January.",
       "tags": [
@@ -376,7 +334,7 @@
       ],
       "reward": "Earn a digital finisher's badge for your Trophy Case.",
       "club": "https://www.strava.com/clubs/231407",
-      "participants": "226524"
+      "participants": "233233"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10248",
@@ -384,9 +342,9 @@
       "logo_url": "https://dgalywyr863hv.cloudfront.net/challenges/10248/10248-logo.png",
       "name": "January 10K Challenge",
       "description": "10K. One run. Any pace you like.",
-      "time": "Jan 1, 2027 to Jan 31, 2027  —  1 day until start",
+      "time": "Jan 1, 2027 to Jan 31, 2027  —  30 days left",
       "start_date": "Jan 1, 2027",
-      "status": "upcoming",
+      "status": "running",
       "challenge_days": "31",
       "task": "Complete a 10 km (6.2 mi) run.",
       "tags": [
@@ -397,7 +355,7 @@
       ],
       "reward": "Earn a digital finisher's badge for your Trophy Case.",
       "club": "https://www.strava.com/clubs/231407",
-      "participants": "409296"
+      "participants": "420826"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10249",
@@ -405,9 +363,9 @@
       "logo_url": "https://dgalywyr863hv.cloudfront.net/challenges/10249/10249-logo.png",
       "name": "January Half Marathon Challenge",
       "description": "One run, 13.1 miles. Race day or long run day, it all counts.",
-      "time": "Jan 1, 2027 to Jan 31, 2027  —  1 day until start",
+      "time": "Jan 1, 2027 to Jan 31, 2027  —  30 days left",
       "start_date": "Jan 1, 2027",
-      "status": "upcoming",
+      "status": "running",
       "challenge_days": "31",
       "task": "Complete a 13.1 mi (21.1 km) run.",
       "tags": [
@@ -418,7 +376,7 @@
       ],
       "reward": "Earn a digital finisher's badge for your Trophy Case.",
       "club": "https://www.strava.com/clubs/231407",
-      "participants": "259391"
+      "participants": "266696"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10250",
@@ -426,9 +384,9 @@
       "logo_url": "https://dgalywyr863hv.cloudfront.net/challenges/10250/10250-logo.png",
       "name": "January Elevation Challenge",
       "description": "Find a hill. Run it again. Climb 2,000 meters this month.",
-      "time": "Jan 1, 2027 to Jan 31, 2027  —  1 day until start",
+      "time": "Jan 1, 2027 to Jan 31, 2027  —  30 days left",
       "start_date": "Jan 1, 2027",
-      "status": "upcoming",
+      "status": "running",
       "challenge_days": "31",
       "task": "Climb a total of 2,000 m (6,561.7 ft) in January.",
       "tags": [
@@ -442,7 +400,7 @@
       ],
       "reward": "Earn a digital finisher's badge for your Trophy Case.",
       "club": "https://www.strava.com/clubs/231407",
-      "participants": "229377"
+      "participants": "236441"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10251",
@@ -450,9 +408,9 @@
       "logo_url": "https://dgalywyr863hv.cloudfront.net/challenges/10251/10251-logo.png",
       "name": "January Run 100K Challenge",
       "description": "One month. 100 kilometers. As many runs as it takes.",
-      "time": "Jan 1, 2027 to Jan 31, 2027  —  1 day until start",
+      "time": "Jan 1, 2027 to Jan 31, 2027  —  30 days left",
       "start_date": "Jan 1, 2027",
-      "status": "upcoming",
+      "status": "running",
       "challenge_days": "31",
       "task": "Run a total of 100 km (62.1 mi) in January.",
       "tags": [
@@ -463,7 +421,7 @@
       ],
       "reward": "Earn a digital finisher's badge for your Trophy Case.",
       "club": "https://www.strava.com/clubs/231407",
-      "participants": "328305"
+      "participants": "337971"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10252",
@@ -471,9 +429,9 @@
       "logo_url": "https://dgalywyr863hv.cloudfront.net/challenges/10252/10252-logo.png",
       "name": "January Cycling Elevation Challenge",
       "description": "Shift down and climb. 7,000 meters of elevation this month.",
-      "time": "Jan 1, 2027 to Jan 31, 2027  —  1 day until start",
+      "time": "Jan 1, 2027 to Jan 31, 2027  —  30 days left",
       "start_date": "Jan 1, 2027",
-      "status": "upcoming",
+      "status": "running",
       "challenge_days": "31",
       "task": "Climb a total of 7,000 m (22,965.9 ft) in January.",
       "tags": [
@@ -485,7 +443,7 @@
       ],
       "reward": "Earn a digital finisher's badge for your Trophy Case.",
       "club": "https://www.strava.com/clubs/231407",
-      "participants": "123881"
+      "participants": "126933"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10253",
@@ -493,9 +451,9 @@
       "logo_url": "https://dgalywyr863hv.cloudfront.net/challenges/10253/10253-logo.png",
       "name": "January Gran Fondo Challenge",
       "description": "100 km. One ride. Bring snacks.",
-      "time": "Jan 1, 2027 to Jan 31, 2027  —  1 day until start",
+      "time": "Jan 1, 2027 to Jan 31, 2027  —  30 days left",
       "start_date": "Jan 1, 2027",
-      "status": "upcoming",
+      "status": "running",
       "challenge_days": "31",
       "task": "Complete a 100 km (62.1 mi) ride.",
       "tags": [
@@ -507,7 +465,7 @@
       ],
       "reward": "Earn a digital finisher's badge for your Trophy Case.",
       "club": "https://www.strava.com/clubs/231407",
-      "participants": "146679"
+      "participants": "150200"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10254",
@@ -515,9 +473,9 @@
       "logo_url": "https://dgalywyr863hv.cloudfront.net/challenges/10254/10254-logo.png",
       "name": "January Ride 800K Challenge",
       "description": "One month. 800 km. Our longest cycling distance challenge.",
-      "time": "Jan 1, 2027 to Jan 31, 2027  —  1 day until start",
+      "time": "Jan 1, 2027 to Jan 31, 2027  —  30 days left",
       "start_date": "Jan 1, 2027",
-      "status": "upcoming",
+      "status": "running",
       "challenge_days": "31",
       "task": "Bike a total of 800 km (497.1 mi) in January.",
       "tags": [
@@ -531,7 +489,7 @@
       ],
       "reward": "Earn a digital finisher's badge for your Trophy Case.",
       "club": "https://www.strava.com/clubs/231407",
-      "participants": "133045"
+      "participants": "136190"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10255",
@@ -539,9 +497,9 @@
       "logo_url": "https://dgalywyr863hv.cloudfront.net/challenges/10255/10255-logo.png",
       "name": "January Ride 200K Challenge",
       "description": "One month. 200 km. Every ride counts.",
-      "time": "Jan 1, 2027 to Jan 31, 2027  —  1 day until start",
+      "time": "Jan 1, 2027 to Jan 31, 2027  —  30 days left",
       "start_date": "Jan 1, 2027",
-      "status": "upcoming",
+      "status": "running",
       "challenge_days": "31",
       "task": "Bike a total of 200 km (124.3 mi) in January.",
       "tags": [
@@ -555,7 +513,7 @@
       ],
       "reward": "Earn a digital finisher's badge for your Trophy Case.",
       "club": "https://www.strava.com/clubs/231407",
-      "participants": "125149"
+      "participants": "127661"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10256",
@@ -563,9 +521,9 @@
       "logo_url": "https://dgalywyr863hv.cloudfront.net/challenges/10256/10256-logo.png",
       "name": "January Ten Days Active Challenge",
       "description": "10 minutes across 10 days in 1 month. Any activity counts.",
-      "time": "Jan 1, 2027 to Jan 31, 2027  —  1 day until start",
+      "time": "Jan 1, 2027 to Jan 31, 2027  —  30 days left",
       "start_date": "Jan 1, 2027",
-      "status": "upcoming",
+      "status": "running",
       "challenge_days": "31",
       "task": "Do 10 minutes of activity for 10 days this month. Any activity counts!",
       "tags": [
@@ -628,7 +586,7 @@
       ],
       "reward": "Earn a digital finisher's badge for your Trophy Case.",
       "club": "https://www.strava.com/clubs/231407",
-      "participants": "493557"
+      "participants": "507171"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10258",
@@ -636,9 +594,9 @@
       "logo_url": "https://dgalywyr863hv.cloudfront.net/challenges/10258/10258-logo.png",
       "name": "January 180 Minute Sweat Challenge",
       "description": "Three hours. One activity. Any sport you like.",
-      "time": "Jan 1, 2027 to Jan 31, 2027  —  1 day until start",
+      "time": "Jan 1, 2027 to Jan 31, 2027  —  30 days left",
       "start_date": "Jan 1, 2027",
-      "status": "upcoming",
+      "status": "running",
       "challenge_days": "31",
       "task": "Complete a single activity that is 180-minutes long",
       "tags": [
@@ -701,7 +659,7 @@
       ],
       "reward": "Earn a digital finisher's badge for your Trophy Case.",
       "club": "https://www.strava.com/clubs/231407",
-      "participants": "371155"
+      "participants": "381525"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10259",
@@ -709,9 +667,9 @@
       "logo_url": "https://dgalywyr863hv.cloudfront.net/challenges/10259/10259-logo.png",
       "name": "January 5K x Runna Challenge",
       "description": "Hit the track, trail or treadmill: run a 5K, unlock a free month of Runna",
-      "time": "Jan 1, 2027 to Jan 31, 2027  —  1 day until start",
+      "time": "Jan 1, 2027 to Jan 31, 2027  —  30 days left",
       "start_date": "Jan 1, 2027",
-      "status": "upcoming",
+      "status": "running",
       "challenge_days": "31",
       "task": "Complete a 5 km (3.1 mi) run.",
       "tags": [
@@ -722,7 +680,7 @@
       ],
       "reward": "Complete the challenge to earn your badge and unlock one free month of Runna (new users only).",
       "club": "https://www.strava.com/clubs/886292",
-      "participants": "524248"
+      "participants": "540028"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10260",
@@ -730,9 +688,9 @@
       "logo_url": "https://dgalywyr863hv.cloudfront.net/challenges/10260/10260-logo.png",
       "name": "January Runna 400-minute Challenge",
       "description": "Log 400 minutes of any activity and unlock a free month of Runna",
-      "time": "Jan 1, 2027 to Jan 31, 2027  —  1 day until start",
+      "time": "Jan 1, 2027 to Jan 31, 2027  —  30 days left",
       "start_date": "Jan 1, 2027",
-      "status": "upcoming",
+      "status": "running",
       "challenge_days": "31",
       "task": "Complete 400 mins of activity in January - any sport counts!",
       "tags": [
@@ -795,7 +753,7 @@
       ],
       "reward": "Complete the challenge to earn your badge and unlock one free month of Runna (new users only).",
       "club": "https://www.strava.com/clubs/886292",
-      "participants": "497905"
+      "participants": "512048"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10261",
@@ -803,9 +761,9 @@
       "logo_url": "https://dgalywyr863hv.cloudfront.net/challenges/10261/10261-logo.png",
       "name": "January Winter Sports x Backcountry Challenge",
       "description": "Seize the powder! Log 250 minutes of snow sports this month.",
-      "time": "Jan 1, 2027 to Jan 31, 2027  —  1 day until start",
+      "time": "Jan 1, 2027 to Jan 31, 2027  —  30 days left",
       "start_date": "Jan 1, 2027",
-      "status": "upcoming",
+      "status": "running",
       "challenge_days": "31",
       "task": "Complete 250 minutes of snow sports",
       "tags": [
@@ -819,7 +777,7 @@
       ],
       "reward": "Earn a digital finisher's badge for your Trophy Case.",
       "club": "https://www.strava.com/clubs/409",
-      "participants": "14138"
+      "participants": "14516"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10262",
@@ -827,9 +785,9 @@
       "logo_url": "https://dgalywyr863hv.cloudfront.net/challenges/10262/10262-logo.png",
       "name": "LSKD 27km for 2027",
       "description": "Run 27km in January for 20% off LSKD + a shot at 1 of 10 race kits.",
-      "time": "Jan 1, 2027 to Jan 31, 2027  —  1 day until start",
+      "time": "Jan 1, 2027 to Jan 31, 2027  —  30 days left",
       "start_date": "Jan 1, 2027",
-      "status": "upcoming",
+      "status": "running",
       "challenge_days": "31",
       "task": "Run 27km in January",
       "tags": [
@@ -841,7 +799,7 @@
       ],
       "reward": "Run 27km in January to unlock 20% off full-priced LSKD, a custom badge and a shot at 1 of 10 LSKD race kits.",
       "club": "https://www.strava.com/clubs/1012283",
-      "participants": "54241"
+      "participants": "56752"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10263",
@@ -849,7 +807,7 @@
       "logo_url": "https://dgalywyr863hv.cloudfront.net/challenges/10263/10263-logo.png",
       "name": "Desafio Vingadores: Doutor Destino",
       "description": "Doomsday is coming. Run the Avengers segment in Ibirapuera Park.",
-      "time": "Dec 17, 2026 to Jan 13, 2027  —  13 days left",
+      "time": "Dec 17, 2026 to Jan 13, 2027  —  12 days left",
       "start_date": "Dec 17, 2026",
       "status": "running",
       "challenge_days": "28",
@@ -858,7 +816,7 @@
          "Run"
       ],
       "reward": "Complete the mission in Ibirapuera Park and unlock the Avengers: Doomsday digital badge on Strava.",
-      "participants": "23426"
+      "participants": "23470"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10264",
@@ -866,9 +824,9 @@
       "logo_url": "https://dgalywyr863hv.cloudfront.net/challenges/10264/10264-logo.png",
       "name": "January Winter Sports Challenge",
       "description": "Embrace the chill. Log 1,000 minutes of winter sports this month.",
-      "time": "Jan 1, 2027 to Jan 31, 2027  —  1 day until start",
+      "time": "Jan 1, 2027 to Jan 31, 2027  —  30 days left",
       "start_date": "Jan 1, 2027",
-      "status": "upcoming",
+      "status": "running",
       "challenge_days": "31",
       "task": "Complete 1000 minutes of skiing, ice skating, snowboarding and/or snowshoeing this month",
       "tags": [
@@ -881,7 +839,7 @@
       ],
       "reward": "Earn a digital finisher's badge for your trophy case.",
       "club": "https://www.strava.com/clubs/231407",
-      "participants": "67888"
+      "participants": "69173"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10265",
@@ -889,9 +847,9 @@
       "logo_url": "https://dgalywyr863hv.cloudfront.net/challenges/10265/10265-logo.png",
       "name": "Move Your Way with HelloFresh",
       "description": "Move to unlock your HelloFresh dinner offer and free kitchen appliance.",
-      "time": "Jan 1, 2027 to Jan 31, 2027  —  1 day until start",
+      "time": "Jan 1, 2027 to Jan 31, 2027  —  30 days left",
       "start_date": "Jan 1, 2027",
-      "status": "upcoming",
+      "status": "running",
       "challenge_days": "31",
       "task": "Complete 200 minutes of movement.",
       "tags": [
@@ -954,7 +912,7 @@
       ],
       "reward": "Unlock a HelloFresh offer including a free kitchen appliance when you log 200 minutes of movement this January.",
       "club": "https://www.strava.com/clubs/290924",
-      "participants": "42414"
+      "participants": "42889"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10267",
@@ -962,9 +920,9 @@
       "logo_url": "https://dgalywyr863hv.cloudfront.net/challenges/10267/10267-logo.png",
       "name": "No more boring dinners with HelloFresh",
       "description": "Move 200 minutes in January and unlock your HelloFresh reward.",
-      "time": "Jan 1, 2027 to Jan 31, 2027  —  1 day until start",
+      "time": "Jan 1, 2027 to Jan 31, 2027  —  30 days left",
       "start_date": "Jan 1, 2027",
-      "status": "upcoming",
+      "status": "running",
       "challenge_days": "31",
       "task": "200 minutes of movement.",
       "tags": [
@@ -1027,7 +985,7 @@
       ],
       "reward": "Move 200 minutes for an exclusive HelloFresh discount and a free KitchenAid Chopper with your 4th box.",
       "club": "https://www.strava.com/clubs/290924",
-      "participants": "21352"
+      "participants": "21529"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10268",
@@ -1035,9 +993,9 @@
       "logo_url": "https://dgalywyr863hv.cloudfront.net/challenges/10268/10268-logo.png",
       "name": "Get back on track with HelloFresh!",
       "description": "Move for 200 minutes in January to unlock a special offer from HelloFresh!",
-      "time": "Jan 1, 2027 to Jan 31, 2027  —  1 day until start",
+      "time": "Jan 1, 2027 to Jan 31, 2027  —  30 days left",
       "start_date": "Jan 1, 2027",
-      "status": "upcoming",
+      "status": "running",
       "challenge_days": "31",
       "task": "200 minutes of movement.",
       "tags": [
@@ -1100,7 +1058,7 @@
       ],
       "reward": "Log 200 minutes of movement to unlock 10 Free Meals \\u0026 a Free* KitchenAid Go® Hand Blender at HelloFresh!",
       "club": "https://www.strava.com/clubs/290924",
-      "participants": "39723"
+      "participants": "41093"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10269",
@@ -1108,9 +1066,9 @@
       "logo_url": "https://dgalywyr863hv.cloudfront.net/challenges/10269/10269-logo.png",
       "name": "Get back on track with HelloFresh!",
       "description": "Move for 200 minutes this January &amp;amp; unlock 25 Free Meals with HelloFresh!",
-      "time": "Jan 1, 2027 to Jan 31, 2027  —  1 day until start",
+      "time": "Jan 1, 2027 to Jan 31, 2027  —  30 days left",
       "start_date": "Jan 1, 2027",
-      "status": "upcoming",
+      "status": "running",
       "challenge_days": "31",
       "task": "200 minutes of movement.",
       "tags": [
@@ -1173,7 +1131,7 @@
       ],
       "reward": "Log 200 minutes of movement to unlock 25 free meals from HelloFresh.",
       "club": "https://www.strava.com/clubs/290924",
-      "participants": "15097"
+      "participants": "15458"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10270",
@@ -1181,9 +1139,9 @@
       "logo_url": "https://dgalywyr863hv.cloudfront.net/challenges/10270/10270-logo.png",
       "name": "Get back on track with HelloFresh!",
       "description": "HelloFresh Challenge: 200 Minutes to a Healthier, Happier You!",
-      "time": "Jan 1, 2027 to Jan 31, 2027  —  1 day until start",
+      "time": "Jan 1, 2027 to Jan 31, 2027  —  30 days left",
       "start_date": "Jan 1, 2027",
-      "status": "upcoming",
+      "status": "running",
       "challenge_days": "31",
       "task": "200 minutes of movement.",
       "tags": [
@@ -1246,7 +1204,7 @@
       ],
       "reward": "Welcome to the challenge: prioritize well-being, commit to 200 mins, unlock an exclusive discount. Join now.",
       "club": "https://www.strava.com/clubs/290924",
-      "participants": "14826"
+      "participants": "15822"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10271",
@@ -1254,9 +1212,9 @@
       "logo_url": "https://dgalywyr863hv.cloudfront.net/challenges/10271/10271-logo.png",
       "name": "No more boring dinners with HelloFresh",
       "description": "Move 200 minutes in January and unlock your HelloFresh reward.",
-      "time": "Jan 1, 2027 to Jan 31, 2027  —  1 day until start",
+      "time": "Jan 1, 2027 to Jan 31, 2027  —  30 days left",
       "start_date": "Jan 1, 2027",
-      "status": "upcoming",
+      "status": "running",
       "challenge_days": "31",
       "task": "200 minutes of movement.",
       "tags": [
@@ -1319,7 +1277,7 @@
       ],
       "reward": "Move 200 minutes for an exclusive HelloFresh discount and a free Greenpan Airfryer with your 5th box.",
       "club": "https://www.strava.com/clubs/290924",
-      "participants": "37020"
+      "participants": "37378"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10279",
@@ -1327,9 +1285,9 @@
       "logo_url": "https://dgalywyr863hv.cloudfront.net/challenges/10279/10279-logo.png",
       "name": "Jet2 presents: it's the Little Things | January",
       "description": "Log 10 days in January for a chance to win a Jet2 holiday and vouchers!",
-      "time": "Jan 1, 2027 to Jan 31, 2027  —  1 day until start",
+      "time": "Jan 1, 2027 to Jan 31, 2027  —  30 days left",
       "start_date": "Jan 1, 2027",
-      "status": "upcoming",
+      "status": "running",
       "challenge_days": "31",
       "task": "Log 10 active days.",
       "tags": [
@@ -1392,7 +1350,7 @@
       ],
       "reward": "Challenge finishers enter a draw for a chance to win a Jet2 holiday to Madeira or one of 10 £200 holiday vouchers.",
       "club": "https://www.strava.com/clubs/1872292",
-      "participants": "40049"
+      "participants": "40694"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10281",
@@ -1400,9 +1358,9 @@
       "logo_url": "https://dgalywyr863hv.cloudfront.net/challenges/10281/10281-logo.png",
       "name": "HelloFresh: Move toward great dinners",
       "description": "Move 200 mins. SE/DK: 40% off + free delivery. NO: 20 dinners from 54 kr",
-      "time": "Jan 1, 2027 to Jan 31, 2027  —  1 day until start",
+      "time": "Jan 1, 2027 to Jan 31, 2027  —  30 days left",
       "start_date": "Jan 1, 2027",
-      "status": "upcoming",
+      "status": "running",
       "challenge_days": "31",
       "task": "200 minutes of movement.",
       "tags": [
@@ -1465,7 +1423,7 @@
       ],
       "reward": "Log 200 mins in January. SE/DK: 40% off + free delivery. NO: 20 dinners from 54 kr each + 4 months free snacks",
       "club": "https://www.strava.com/clubs/290924",
-      "participants": "8313"
+      "participants": "8448"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10282",
@@ -1473,9 +1431,9 @@
       "logo_url": "https://dgalywyr863hv.cloudfront.net/challenges/10282/10282-logo.png",
       "name": "Fuel up with HelloFresh",
       "description": "Move 200 mins in January to unlock an exclusive HelloFresh offer!",
-      "time": "Jan 1, 2027 to Jan 31, 2027  —  1 day until start",
+      "time": "Jan 1, 2027 to Jan 31, 2027  —  30 days left",
       "start_date": "Jan 1, 2027",
-      "status": "upcoming",
+      "status": "running",
       "challenge_days": "31",
       "task": "200 minutes of movement.",
       "tags": [
@@ -1538,7 +1496,7 @@
       ],
       "reward": "Log 200 mins of movement to unlock a box discount + the chance to get a free kitchen appliance (by country)*!",
       "club": "https://www.strava.com/clubs/290924",
-      "participants": "31121"
+      "participants": "31442"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10284",
@@ -1546,7 +1504,7 @@
       "logo_url": "https://dgalywyr863hv.cloudfront.net/challenges/10284/10284-logo.png",
       "name": "The 300 minutes Revolut Bank",
       "description": "We&amp;#39;re starting the year in good shape, both in sports and in banking.",
-      "time": "Jan 7, 2027 to Feb 3, 2027  —  7 days until start",
+      "time": "Jan 7, 2027 to Feb 3, 2027  —  6 days until start",
       "start_date": "Jan 7, 2027",
       "status": "upcoming",
       "challenge_days": "28",
@@ -1610,7 +1568,7 @@
          "Yoga"
       ],
       "reward": "Complete this challenge to win 3 months of Revolut Premium and a chance to win a year of Revolut Metal.",
-      "participants": "35393"
+      "participants": "35738"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10286",
@@ -1618,9 +1576,9 @@
       "logo_url": "https://dgalywyr863hv.cloudfront.net/challenges/10286/10286-logo.png",
       "name": "Run a Tab with Michelob ULTRA ZERO",
       "description": "Turn miles into rounds of beer.",
-      "time": "Jan 1, 2027 to Feb 28, 2027  —  1 day until start",
+      "time": "Jan 1, 2027 to Feb 28, 2027  —  58 days left",
       "start_date": "Jan 1, 2027",
-      "status": "upcoming",
+      "status": "running",
       "challenge_days": "59",
       "task": "Log miles between January 1 and February 28, 2027, a minimum of 5 miles.",
       "tags": [
@@ -1683,7 +1641,7 @@
       ],
       "reward": "Those miles are paying off. See how much you can get off your bar tab with Michelob ULTRA ZERO.​",
       "club": "https://www.strava.com/clubs/674998",
-      "participants": "25768"
+      "participants": "26437"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10291",
@@ -1691,7 +1649,7 @@
       "logo_url": "https://dgalywyr863hv.cloudfront.net/challenges/10291/10291-logo.png",
       "name": "Cymbiotika Daily Rituals Challenge",
       "description": "Complete 20 minutes of movement every day to unlock 30% off.",
-      "time": "Jan 8, 2027 to Jan 21, 2027  —  8 days until start",
+      "time": "Jan 8, 2027 to Jan 21, 2027  —  7 days until start",
       "start_date": "Jan 8, 2027",
       "status": "upcoming",
       "challenge_days": "14",
@@ -1755,7 +1713,7 @@
          "Yoga"
       ],
       "reward": "Complete to unlock 30% off your online order of Cymbiotika.",
-      "participants": "30155"
+      "participants": "30997"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10293",
@@ -1763,9 +1721,9 @@
       "logo_url": "https://dgalywyr863hv.cloudfront.net/challenges/10293/10293-logo.png",
       "name": "Apple Watch: Don’t Give In Challenge",
       "description": "Apple Watch motivates you to commit to your resolutions once and for all.",
-      "time": "Jan 1, 2027 to Jan 31, 2027  —  1 day until start",
+      "time": "Jan 1, 2027 to Jan 31, 2027  —  30 days left",
       "start_date": "Jan 1, 2027",
-      "status": "upcoming",
+      "status": "running",
       "challenge_days": "31",
       "task": "Log at least 2 workouts every week during the month of January.",
       "tags": [
@@ -1811,7 +1769,7 @@
          "Yoga"
       ],
       "reward": "Complete the challenge to earn your Apple Watch badge",
-      "participants": "42360"
+      "participants": "44263"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10294",
@@ -1819,9 +1777,9 @@
       "logo_url": "https://dgalywyr863hv.cloudfront.net/challenges/10294/10294-logo.png",
       "name": "Blumhouse RIVER Movie Challenge",
       "description": "Swim. Bike. Run. To Survive and win a ticket to see RIVER, only in theaters",
-      "time": "Jan 1, 2027 to Jan 15, 2027  —  1 day until start",
+      "time": "Jan 1, 2027 to Jan 15, 2027  —  14 days left",
       "start_date": "Jan 1, 2027",
-      "status": "upcoming",
+      "status": "running",
       "challenge_days": "15",
       "task": "Complete two activities within two weeks that involve swim, ride or run.",
       "tags": [
@@ -1845,7 +1803,7 @@
          "Windsurf"
       ],
       "reward": "Survivors earn an “I SURVIVED RIVER” badge and a chance to win a Fandango code to see RIVER, only in theaters.",
-      "participants": "30221"
+      "participants": "31217"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10299",
@@ -1853,7 +1811,7 @@
       "logo_url": "https://dgalywyr863hv.cloudfront.net/challenges/10299/10299-logo.png",
       "name": "End Strong, Start Stronger",
       "description": "Join and complete this challenge to be automatically entered to win $2K.",
-      "time": "Dec 26, 2026 to Jan 4, 2027  —  4 days left",
+      "time": "Dec 26, 2026 to Jan 4, 2027  —  3 days left",
       "start_date": "Dec 26, 2026",
       "status": "running",
       "challenge_days": "10",
@@ -1918,7 +1876,7 @@
       ],
       "reward": "Finish for a chance to win $2K to fuel your next adventure, or 1 of 15 annual subscriptions. US only.",
       "club": "https://www.strava.com/clubs/231407",
-      "participants": "103120"
+      "participants": "104917"
    },
    {
       "challenge_url": "https://www.strava.com/challenges/10300",
@@ -1926,9 +1884,9 @@
       "logo_url": "https://dgalywyr863hv.cloudfront.net/challenges/10300/10300-logo.png",
       "name": "Get Fueled by The Feed",
       "description": "Design a custom Feed bottle + save 20% on Creatine Candy",
-      "time": "Jan 1, 2027 to Jan 31, 2027  —  1 day until start",
+      "time": "Jan 1, 2027 to Jan 31, 2027  —  30 days left",
       "start_date": "Jan 1, 2027",
-      "status": "upcoming",
+      "status": "running",
       "challenge_days": "31",
       "task": "120 minutes of activity",
       "tags": [
@@ -1991,6 +1949,6 @@
       ],
       "reward": "Design a one-of-a-kind Feed bottle, plus save 20% on The Feed Lab Creatine Candy",
       "club": "https://www.strava.com/clubs/280372",
-      "participants": "46706"
+      "participants": "48357"
    }
 ]
